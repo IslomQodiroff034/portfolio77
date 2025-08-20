@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qodirov Islom - Kreativ Video Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <meta name="description" content="Professional video editing services by Qodirov Islom. Creative video montage, color grading, motion graphics and more.">
+    <meta name="keywords" content="video editing, video montage, motion graphics, video editor, creative content">
+</head>
+<body>
+    <!-- Custom Cursor Trail -->
+    <div id="cursor-trail"></div>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <span class="text-gradient">Videomontajchi</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-key="nav.home">Asosiy</a>
+                <a href="#about" class="nav-link" data-key="nav.about">Men haqimda</a>
+                <a href="#portfolio" class="nav-link" data-key="nav.portfolio">Loyihalar</a>
+                <a href="#services" class="nav-link" data-key="nav.services">Xizmatlar</a>
+                <a href="#contact" class="nav-link" data-key="nav.contact">Aloqa</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="language-btn" id="language-btn">🇺🇿 UZ</button>
+                    <div class="language-dropdown" id="language-dropdown">
+                        <button onclick="changeLanguage('uz')">🇺🇿 O'zbek</button>
+                        <button onclick="changeLanguage('ru')">🇷🇺 Русский</button>
+                        <button onclick="changeLanguage('en')">🇬🇧 English</button>
+                    </div>
+                </div>
+                <button class="contact-btn" onclick="scrollToSection('contact')" data-key="nav.contact_us">Biz bilan aloqa</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-background">
+                <div class="floating-elements">
+                    <div class="floating-element element-1"></div>
+                    <div class="floating-element element-2"></div>
+                    <div class="floating-element element-3"></div>
+                    <div class="floating-element element-4"></div>
+                    <div class="floating-element element-5"></div>
+                    <div class="floating-element element-6"></div>
+                </div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span data-key="hero.creative">Kreativ</span>
+                            <span class="text-gradient" data-key="hero.video_editor">Video Editor</span>
+                        </h1>
+                        <p class="hero-description" data-key="hero.description">
+                            Sizning g'oyalaringizni jonli va ta'sirli videolarga aylantiramiz
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn-primary" onclick="scrollToSection('contact')" data-key="hero.start_project">
+                                Loyihani boshlash
+                            </button>
+                            <button class="btn-secondary" onclick="scrollToSection('portfolio')" data-key="hero.view_projects">
+                                Loyihalarni ko'rish
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">80%</div>
+                            <div class="stat-label" data-key="hero.satisfied_clients">Mamnun mijozlar</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label" data-key="hero.completed_videos">Yakunlangan videolar</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label" data-key="hero.years_experience">Yillik tajriba</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="text-gradient" data-key="about.title">Men haqimda</span>
+                    </h2>
+                    <p class="section-subtitle" data-key="about.subtitle">
+                        Qodirov Islom - Kreativ Video Editor va web dasturchi
+                    </p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-left">
+                        <div class="about-image">
+                            <div class="image-placeholder">
+                                <div class="image-icon">👨‍💻</div>
+                                <div class="image-text">Qodirov Islom</div>
+                            </div>
+                            <div class="image-overlay"></div>
+                            <div class="image-badge">
+                                <span>💻 Web & Video</span>
+                            </div>
+                        </div>
+                        
+                        <div class="about-text-card">
+                            <h3>Qodirov Islom</h3>
+                            <p data-key="about.greeting">
+                                Assalomu Alaykum men Qodirov Islom. Media va IT sohasida 2+ yillik tajriba. 
+                                Web sayt yasashim haqida ham malakam bor. Video montaj sohasida ham 
+                                yaxshi ko'nikmalar to'pladim va camera bilan ishlashim odamlarning e'tiborini tortadi. 
+                                Har bir loyihaga ijodiy yondashuv va professional sifat bilan qarashim mening asosiy tamoyilim.
+                            </p>
+                            <div class="passion-text">
+                                <span class="heart-icon">❤️</span>
+                                <span data-key="about.passion">Video va web yaratish - mening ishtiyoqim!</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-right">
+                        <div class="skills-section">
+                            <h4><span class="skills-icon">🎯</span><span data-key="about.skills_title">Texnik ko'nikmalar</span></h4>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span>Adobe Premiere Pro</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="75"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span>After Effects</span>
+                                        <span>65%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="65"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span data-key="skills.camera_work">Kamera bilan ishlash</span>
+                                        <span>60%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="60"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span data-key="skills.motion_graphics">Harakatli grafika</span>
+                                        <span>50%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="50"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="achievements-grid">
+                            <div class="achievement-item">
+                                <div class="achievement-icon">⏰</div>
+                                <div class="achievement-number">2+</div>
+                                <div class="achievement-text" data-key="about.years_experience_field">Yillik tajriba</div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon">👥</div>
+                                <div class="achievement-number">80%</div>
+                                <div class="achievement-text" data-key="about.satisfied_clients_work">Mamnun mijozlar</div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🎬</div>
+                                <div class="achievement-number">15+</div>
+                                <div class="achievement-text" data-key="about.completed_projects">Yakunlangan loyihalar</div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon">⭐</div>
+                                <div class="achievement-number">4.8</div>
+                                <div class="achievement-text" data-key="about.client_rating">Mijozlar baholashi</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specialties-section">
+                    <h3 data-key="about.specialty_title">Mening ixtisosligim</h3>
+                    <div class="specialties-grid">
+                        <div class="specialty-card">
+                            <div class="specialty-emoji">💻</div>
+                            <div class="specialty-content">
+                                <h4 data-key="specialty.life_work">Media va Dasturlash sohasida 2+ yillik tajriba</h4>
+                                <p data-key="specialty.life_work_desc">Texnologiya va kreativlikni birlashtirish</p>
+                            </div>
+                        </div>
+                        <div class="specialty-card">
+                            <div class="specialty-emoji">🌐</div>
+                            <div class="specialty-content">
+                                <h4 data-key="specialty.web_development">Web saytlar yasash va dasturlash</h4>
+                                <p data-key="specialty.web_development_desc">Zamonaviy web texnologiyalar bilan ishlash</p>
+                            </div>
+                        </div>
+                        <div class="specialty-card">
+                            <div class="specialty-emoji">🚀</div>
+                            <div class="specialty-content">
+                                <h4 data-key="specialty.brand_growth">Kontent orqali brendingizni rivojlantiramiz</h4>
+                                <p data-key="specialty.brand_growth_desc">Sizning brendingiz uchun kuchli video</p>
+                            </div>
+                        </div>
+                        <div class="specialty-card">
+                            <div class="specialty-emoji">🎬</div>
+                            <div class="specialty-content">
+                                <h4 data-key="specialty.social_videos">Ijtimoiy tarmoqlar uchun kreativ videolar</h4>
+                                <p data-key="specialty.social_videos_desc">Zamonaviy platformalar uchun moslashtirilgan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="text-gradient" data-key="portfolio.title">Loyihalarim</span>
+                    </h2>
+                    <p class="section-subtitle" data-key="portfolio.subtitle">
+                        Eng yaxshi video loyihalarimiz bilan tanishing. Har bir video professional sifat va kreativ yondashuv bilan yaratilgan.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Portfolio Item 1 -->
+                    <div class="portfolio-item" data-video="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="portfolio-image">
+                            <div class="video-placeholder">
+                                <div class="video-icon">🎬</div>
+                                <div class="video-text">Kreativ Video</div>
+                            </div>
+                            <div class="play-overlay">
+                                <div class="play-btn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="project-number">01</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <span class="icon">👁</span>
+                                    <span>12.5K</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="icon">❤️</span>
+                                    <span>890</span>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Kreativ video loyiha</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 2 -->
+                    <div class="portfolio-item" data-video="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="portfolio-image">
+                            <div class="video-placeholder">
+                                <div class="video-icon">📷</div>
+                                <div class="video-text">Professional Montaj</div>
+                            </div>
+                            <div class="play-overlay">
+                                <div class="play-btn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="project-number">02</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <span class="icon">👁</span>
+                                    <span>8.2K</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="icon">❤️</span>
+                                    <span>564</span>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Professional video montaj</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 3 -->
+                    <div class="portfolio-item" data-video="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="portfolio-image">
+                            <div class="video-placeholder">
+                                <div class="video-icon">✨</div>
+                                <div class="video-text">Sifatli Ishlov</div>
+                            </div>
+                            <div class="play-overlay">
+                                <div class="play-btn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="project-number">03</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <span class="icon">👁</span>
+                                    <span>15.7K</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="icon">❤️</span>
+                                    <span>1.2K</span>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Sifatli video ishlov</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 4 -->
+                    <div class="portfolio-item" data-video="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="portfolio-image">
+                            <div class="video-placeholder">
+                                <div class="video-icon">🎨</div>
+                                <div class="video-text">Motion Graphics</div>
+                            </div>
+                            <div class="play-overlay">
+                                <div class="play-btn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="project-number">04</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <span class="icon">👁</span>
+                                    <span>9.8K</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="icon">❤️</span>
+                                    <span>743</span>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Motion graphics loyiha</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 5 -->
+                    <div class="portfolio-item" data-video="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="portfolio-image">
+                            <div class="video-placeholder">
+                                <div class="video-icon">🎞️</div>
+                                <div class="video-text">Ajoyib Montaj</div>
+                            </div>
+                            <div class="play-overlay">
+                                <div class="play-btn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="project-number">05</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <span class="icon">👁</span>
+                                    <span>25.1K</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="icon">❤️</span>
+                                    <span>2.1K</span>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Ajoyib video montaj</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 6 -->
+                    <div class="portfolio-item" data-video="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="portfolio-image">
+                            <div class="video-placeholder">
+                                <div class="video-icon">⭐</div>
+                                <div class="video-text">Premium Loyiha</div>
+                            </div>
+                            <div class="play-overlay">
+                                <div class="play-btn">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="project-number">06</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <span class="icon">👁</span>
+                                    <span>7.4K</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="icon">❤️</span>
+                                    <span>612</span>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Premium video loyiha</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-cta">
+                    <button class="btn-primary" onclick="scrollToSection('contact')" data-key="portfolio.contact_cta">
+                        Sizning loyihangiz uchun murojaat qiling
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="experience-badge">
+                        <span class="star-icon">⭐</span>
+                        <span data-key="services.experience_badge">2+ yil tajriba</span>
+                    </div>
+                    <h2 class="section-title">
+                        <span class="text-gradient" data-key="services.title">Bizning xizmatlar</span>
+                    </h2>
+                    <p class="section-subtitle" data-key="services.subtitle">
+                        Professional video editing xizmatlarimiz bilan tanishing. Har bir narx 1 martalik uchun!
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">🎬</div>
+                            <div class="service-price">
+                                <div class="price">$10</div>
+                                <div class="duration">1 martali</div>
+                            </div>
+                        </div>
+                        <h3 class="service-title" data-key="project.basic">Video Montaj - Oddiy ($10)</h3>
+                        <p class="service-description">Oddiy video montaj xizmatlari</p>
+                        <ul class="service-features">
+                            <li>Asosiy kesish va birlashtirish</li>
+                            <li>Oddiy o'tishlar</li>
+                            <li>Asosiy rang tuzatish</li>
+                            <li>HD sifat</li>
+                            <li>Tez tayyorlash</li>
+                        </ul>
+                        <button class="service-btn" onclick="selectServiceAndContact('Video Montaj - Oddiy ($10)')" data-key="services.order">
+                            💬 Biz bilan bog'laning
+                        </button>
+                    </div>
+
+                    <div class="service-card popular">
+                        <div class="popular-badge" data-key="services.popular">⭐ Mashhur</div>
+                        <div class="service-header">
+                            <div class="service-icon">📷</div>
+                            <div class="service-price">
+                                <div class="price">$15</div>
+                                <div class="duration">1 martali</div>
+                            </div>
+                        </div>
+                        <h3 class="service-title" data-key="project.standard">Video Montaj - O'rtacha ($15)</h3>
+                        <p class="service-description">O'rtacha darajadagi montaj uchun</p>
+                        <ul class="service-features">
+                            <li>Professional kesish</li>
+                            <li>Kreativ o'tishlar</li>
+                            <li>Rang gradatsiya</li>
+                            <li>Audio balanslashtirish</li>
+                            <li>Full HD sifat</li>
+                            <li>Musiqiy effektlar</li>
+                        </ul>
+                        <button class="service-btn" onclick="selectServiceAndContact('Video Montaj - O\\'rtacha ($15)')" data-key="services.order">
+                            💬 Biz bilan bog'laning
+                        </button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">⭐</div>
+                            <div class="service-price">
+                                <div class="price">$20</div>
+                                <div class="duration">1 martali</div>
+                            </div>
+                        </div>
+                        <h3 class="service-title" data-key="project.premium">Video Montaj - Premium ($20)</h3>
+                        <p class="service-description">Murakkabroq va kreativroq montaj</p>
+                        <ul class="service-features">
+                            <li>Professional montaj</li>
+                            <li><span data-key="skills.motion_graphics">Harakatli grafika</span></li>
+                            <li>Maxsus effektlar</li>
+                            <li>Professional audio</li>
+                            <li>4K sifat</li>
+                            <li>Brending elementlari</li>
+                            <li>Unlimited qayta ishlash</li>
+                        </ul>
+                        <button class="service-btn" onclick="selectServiceAndContact('Video Montaj - Premium ($20)')" data-key="services.order">
+                            💬 Biz bilan bog'laning
+                        </button>
+                    </div>
+                </div>
+
+                <div class="services-cta">
+                    <div class="cta-card">
+                        <h3 data-key="services.telegram_cta">Telegram kanalimizga obuna bo'ling! 🚀</h3>
+                        <p data-key="services.telegram_desc">Eng yangi video loyihalar, montaj sirlari va professional maslahatlar</p>
+                        <div class="cta-buttons">
+                            <button class="btn-telegram" onclick="openTelegramChannel()" data-key="services.subscribe">
+                                💬 Kanalga obuna bo'ling
+                            </button>
+                            <button class="btn-secondary" onclick="openTelegram()" data-key="services.contact_project">
+                                Loyiha uchun murojaat
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="text-gradient" data-key="contact.title">Biz bilan bog'laning</span>
+                    </h2>
+                    <p class="section-subtitle" data-key="contact.subtitle">
+                        Sizning video loyihangiz uchun biz bilan bog'laning. Professional xizmat kafolatlanadi!
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-form-section">
+                        <div class="contact-form-card">
+                            <div class="form-header">
+                                <h3>
+                                    <span class="form-icon">📧</span>
+                                    <span data-key="contact.form_title">Formani to'ldiring</span>
+                                </h3>
+                            </div>
+                            <form id="contact-form" class="contact-form">
+                                <div class="form-group">
+                                    <input type="text" name="name" id="name" required>
+                                    <label for="name" data-key="contact.name_placeholder">Ismingiz</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" name="telegram" id="telegram" required>
+                                    <label for="telegram" data-key="contact.telegram_placeholder">Telegram username (@username)</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" name="phone" id="phone" required>
+                                    <label for="phone" data-key="contact.phone_placeholder">Telefon raqamingiz</label>
+                                </div>
+                                <div class="form-group">
+                                    <select name="project-type" id="project-type" required>
+                                        <option value="" data-key="contact.project_type">Loyiha turini tanlang</option>
+                                        <option value="Video Montaj - Oddiy ($10)" data-key="project.basic">Video Montaj - Oddiy ($10)</option>
+                                        <option value="Video Montaj - O'rtacha ($15)" data-key="project.standard">Video Montaj - O'rtacha ($15)</option>
+                                        <option value="Video Montaj - Premium ($20)" data-key="project.premium">Video Montaj - Premium ($20)</option>
+                                        <option value="Oylikga shartnoma tuzmoqchiman" data-key="project.monthly_contract">Oylikga shartnoma tuzmoqchiman</option>
+                                        <option value="Boshqa" data-key="project.other">Boshqa</option>
+                                    </select>
+                                </div>
+                                <div class="form-group monthly-amount-group" id="monthly-amount-group">
+                                    <input type="number" name="monthly-amount" id="monthly-amount" min="1">
+                                    <label for="monthly-amount" data-key="contact.monthly_amount_placeholder">Oylik to'lov miqdori ($)</label>
+                                </div>
+                                <div class="form-group">
+                                    <textarea name="message" id="message" required rows="4"></textarea>
+                                    <label for="message" data-key="contact.message_placeholder">Loyiha haqida batafsil ma'lumot...</label>
+                                </div>
+                                <button type="submit" class="form-submit-btn" id="submit-btn" data-key="contact.submit">
+                                    💬 Telegram orqali yuborish
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-section">
+                        <div class="contact-info-card">
+                            <h3 data-key="contact.quick_contact">Tezkor aloqa</h3>
+                            <div class="contact-methods">
+                                <a href="https://t.me/islomqodiroff" class="contact-method" target="_blank">
+                                    <div class="method-icon">💬</div>
+                                    <div class="method-info">
+                                        <div class="method-title">Telegram</div>
+                                        <div class="method-value">@islomqodiroff</div>
+                                    </div>
+                                </a>
+                                <a href="tel:+99891207244" class="contact-method">
+                                    <div class="method-icon">📞</div>
+                                    <div class="method-info">
+                                        <div class="method-title" data-key="contact.call">Telefon qiling</div>
+                                        <div class="method-value">+998 91 207 24 44</div>
+                                    </div>
+                                </a>
+                                <a href="mailto:islomqodirov025@gmail.com" class="contact-method">
+                                    <div class="method-icon">📧</div>
+                                    <div class="method-info">
+                                        <div class="method-title">Email</div>
+                                        <div class="method-value">islomqodirov025@gmail.com</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="work-hours-card">
+                            <h3 data-key="contact.work_hours">Ish vaqti</h3>
+                            <div class="work-schedule">
+                                <div class="schedule-item">
+                                    <span data-key="contact.weekdays">Dushanba - Shanba</span>
+                                    <span>9:00 - 19:00</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span data-key="contact.weekend">Yakshanba</span>
+                                    <span data-key="contact.weekend_text">Dam olish kuni</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-cta-card">
+                            <div class="cta-content">
+                                <h3 data-key="contact.professional_video">Professional video xizmat!</h3>
+                                <p data-key="contact.free_consultation">Bepul maslahat va loyiha baholash</p>
+                                <button class="cta-btn" onclick="openTelegram()" data-key="contact.start_now">
+                                    Hoziroq boshlaylik
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="brand-name" data-key="footer.creative_video_editor">Kreativ Video Editor</h3>
+                    <p>Qodirov Islom</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-key="footer.quick_links">Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="#home" data-key="nav.home">Asosiy</a></li>
+                        <li><a href="#about" data-key="nav.about">Men haqimda</a></li>
+                        <li><a href="#portfolio" data-key="nav.portfolio">Loyihalar</a></li>
+                        <li><a href="#services" data-key="nav.services">Xizmatlar</a></li>
+                        <li><a href="#contact" data-key="nav.contact">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-key="footer.contact">Aloqa</h4>
+                    <div class="contact-item">
+                        <span>📞 +998 91 207 24 44</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>💬 @islomqodiroff</span>
+                    </div>
+                    <div class="contact-item">
+                        <span data-key="footer.work_time">Dushanba-Shanba: 9:00-19:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Qodirov Islom. <span data-key="footer.rights">Barcha huquqlar himoyalangan.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="video-modal">
+        <div class="modal-content">
+            <video id="modal-video" controls>
+                <source src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <button class="modal-close" onclick="closeVideoModal()">×</button>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator" id="scroll-indicator">
+        <div class="scroll-progress" id="scroll-progress"></div>
+        <div class="scroll-percentage" id="scroll-percentage">0%</div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message">
+        <span>✅ Xabar muvaffaqiyatli yuborildi!</span>
+    </div>
+
+    <!-- Load JavaScript Modules -->
+    <script src="script.js"></script>
+</body>
+</html>
